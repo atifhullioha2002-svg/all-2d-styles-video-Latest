@@ -1,0 +1,531 @@
+{
+ "title": "Germany's War: 1939 to 1945",
+ "slug": "german-war-mixed",
+ "style": "atlas",
+ "voice": "bm_george",
+ "speed": 0.95,
+ "music": "epic",
+ "fix": {
+  "Barbarossa": "Barba-rossa",
+  "Compiègne": "Kompee-enn",
+  "Ardennes": "Ar-den"
+ },
+ "thumbnail": {
+  "scene": 7,
+  "text": "HOW GERMANY\nLOST THE WAR",
+  "color": "#FFD23F"
+ },
+ "scenes": [
+  {
+   "style": "warfront",
+   "type": "war_tanks",
+   "kicker": "World War Two",
+   "caption": "Germany's War, 1939 to 1945",
+   "say": "In six years, one country set Europe on fire, conquered most of it, and then lost everything."
+  },
+  {
+   "type": "map_title",
+   "kicker": "World War Two",
+   "title": "Germany's War",
+   "sub": "Europe, 1939 to 1945",
+   "view": [
+    15,
+    50,
+    52
+   ],
+   "view_end": [
+    13,
+    51,
+    40
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "highlight_at": "Germany",
+   "labels": [
+    {
+     "text": "Atlantic Ocean",
+     "lon": -14,
+     "lat": 47,
+     "kind": "sea"
+    },
+    {
+     "text": "Mediterranean",
+     "lon": 15,
+     "lat": 36.5,
+     "kind": "sea"
+    },
+    {
+     "text": "Soviet Union",
+     "lon": 36,
+     "lat": 56
+    }
+   ],
+   "say": "This is the story of Germany's war, from nineteen thirty nine to nineteen forty five, told on the map."
+  },
+  {
+   "type": "map_arrows",
+   "chapter": "Poland, 1939",
+   "view": [
+    18,
+    52,
+    22
+   ],
+   "highlight": [
+    "Poland"
+   ],
+   "highlight_color": "#e9c79a",
+   "highlight_at": "Poland",
+   "labels": [
+    {
+     "text": "GERMANY",
+     "lon": 10.5,
+     "lat": 51,
+     "kind": "country"
+    },
+    {
+     "text": "Warsaw",
+     "lon": 21,
+     "lat": 52.2,
+     "kind": "city"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       13.5,
+       53.5
+      ],
+      [
+       17,
+       53.2
+      ],
+      [
+       20.5,
+       52.5
+      ]
+     ],
+     "color": "#a8322d",
+     "label": "North",
+     "at": "invaded"
+    },
+    {
+     "path": [
+      [
+       16.5,
+       50.8
+      ],
+      [
+       18.8,
+       51.4
+      ],
+      [
+       20.8,
+       52
+      ]
+     ],
+     "color": "#a8322d",
+     "label": "South",
+     "at": "invaded"
+    }
+   ],
+   "say": "On the first of September, nineteen thirty nine, German armies invaded Poland from the west, the north and the south."
+  },
+  {
+   "style": "archive",
+   "type": "arc_newspaper",
+   "paper": "THE DAILY RECORD",
+   "date": "Monday, September 4, 1939",
+   "price": "ONE PENNY",
+   "headline": "Britain and France at War",
+   "sub": "Germany ignores ultimatum over Poland",
+   "photo": "crowd",
+   "say": "Two days later, Britain and France declared war on Germany. The Second World War had begun."
+  },
+  {
+   "type": "map_arrows",
+   "chapter": "France, 1940",
+   "view": [
+    4,
+    49.3,
+    20
+   ],
+   "highlight": [
+    "France"
+   ],
+   "highlight_color": "#e9c79a",
+   "highlight_at": "Paris",
+   "labels": [
+    {
+     "text": "Ardennes",
+     "lon": 5.6,
+     "lat": 50.1,
+     "kind": "city"
+    },
+    {
+     "text": "GERMANY",
+     "lon": 10,
+     "lat": 51,
+     "kind": "country"
+    },
+    {
+     "text": "English Channel",
+     "lon": -2,
+     "lat": 50.2,
+     "kind": "sea"
+    },
+    {
+     "text": "Paris",
+     "lon": 2.35,
+     "lat": 48.86,
+     "kind": "city"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       7.2,
+       50.3
+      ],
+      [
+       5.2,
+       49.8
+      ],
+      [
+       3.0,
+       50.0
+      ],
+      [
+       1.8,
+       50.6
+      ]
+     ],
+     "color": "#a8322d",
+     "label": "Through the Ardennes",
+     "at": "forests"
+    },
+    {
+     "path": [
+      [
+       4.5,
+       49.3
+      ],
+      [
+       3.2,
+       49.0
+      ],
+      [
+       2.4,
+       48.9
+      ]
+     ],
+     "color": "#a8322d",
+     "at": "Paris"
+    }
+   ],
+   "say": "In May nineteen forty, German tanks pushed through the Ardennes forests, a route France thought was too difficult. On the fourteenth of June, German troops entered Paris."
+  },
+  {
+   "style": "archive",
+   "type": "arc_newspaper",
+   "chapter": "France falls",
+   "paper": "THE DAILY RECORD",
+   "date": "Sunday, June 23, 1940",
+   "price": "ONE PENNY",
+   "headline": "France Signs Armistice",
+   "sub": "Terms signed at Compiègne, in the railway car of 1918",
+   "photo": "city",
+   "say": "Eight days later, France signed an armistice at Compiègne, in the same railway carriage where Germany had surrendered in nineteen eighteen. France had fallen in about six weeks."
+  },
+  {
+   "type": "map_arrows",
+   "chapter": "Barbarossa, 1941",
+   "view": [
+    30,
+    54,
+    50
+   ],
+   "labels": [
+    {
+     "text": "SOVIET UNION",
+     "lon": 38,
+     "lat": 57,
+     "kind": "country"
+    },
+    {
+     "text": "Leningrad",
+     "lon": 30.3,
+     "lat": 59.9,
+     "kind": "city"
+    },
+    {
+     "text": "Moscow",
+     "lon": 37.6,
+     "lat": 55.75,
+     "kind": "city"
+    },
+    {
+     "text": "Kyiv",
+     "lon": 30.5,
+     "lat": 50.45,
+     "kind": "city"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       21,
+       55
+      ],
+      [
+       25,
+       57
+      ],
+      [
+       30,
+       59.5
+      ]
+     ],
+     "color": "#a8322d",
+     "label": "North",
+     "at": "three"
+    },
+    {
+     "path": [
+      [
+       22.5,
+       52.5
+      ],
+      [
+       28,
+       54
+      ],
+      [
+       36.5,
+       55.6
+      ]
+     ],
+     "color": "#a8322d",
+     "label": "Centre",
+     "at": "three"
+    },
+    {
+     "path": [
+      [
+       23.5,
+       50.5
+      ],
+      [
+       27,
+       50.3
+      ],
+      [
+       30.2,
+       50.4
+      ]
+     ],
+     "color": "#a8322d",
+     "label": "South",
+     "at": "three"
+    }
+   ],
+   "say": "Then Hitler turned east. On the twenty second of June, nineteen forty one, Germany invaded the Soviet Union in three great thrusts: towards Leningrad, Moscow, and Kyiv."
+  },
+  {
+   "style": "warfront",
+   "type": "war_tanks",
+   "kicker": "Operation Barbarossa",
+   "caption": "More than 3,000,000 German troops",
+   "date": "22 June 1941",
+   "say": "More than three million German soldiers took part. It was the largest invasion in history. But the Soviet Union did not collapse, and the winter came."
+  },
+  {
+   "type": "map_fly",
+   "chapter": "Stalingrad, 1942-43",
+   "from": [
+    30,
+    54,
+    50
+   ],
+   "to": [
+    42,
+    49,
+    30
+   ],
+   "label": "",
+   "tag": {
+    "text": "Stalingrad",
+    "lon": 44.5,
+    "lat": 48.7
+   },
+   "labels": [
+    {
+     "text": "SOVIET UNION",
+     "lon": 40,
+     "lat": 53,
+     "kind": "country"
+    },
+    {
+     "text": "Black Sea",
+     "lon": 34,
+     "lat": 43.3,
+     "kind": "sea"
+    },
+    {
+     "text": "Caspian Sea",
+     "lon": 50.5,
+     "lat": 42,
+     "kind": "sea"
+    },
+    {
+     "text": "Moscow",
+     "lon": 37.6,
+     "lat": 55.75,
+     "kind": "city"
+    }
+   ],
+   "say": "In nineteen forty two, the German Sixth Army reached Stalingrad on the Volga. It was surrounded by the Red Army, and on the second of February, nineteen forty three, it surrendered."
+  },
+  {
+   "style": "warfront",
+   "type": "war_ruins",
+   "snow": true,
+   "kicker": "Stalingrad",
+   "caption": "About 91,000 Germans surrender",
+   "date": "2 February 1943",
+   "say": "About ninety one thousand Germans were taken prisoner. It was the turning point of the war in the east. From here, Germany was going backwards."
+  },
+  {
+   "style": "warfront",
+   "type": "war_landing",
+   "chapter": "D-Day, 1944",
+   "kicker": "D-Day, Normandy",
+   "caption": "The Allies land in France",
+   "date": "6 June 1944",
+   "say": "On the sixth of June, nineteen forty four, Allied troops landed on the beaches of Normandy."
+  },
+  {
+   "type": "map_arrows",
+   "chapter": "Closing in, 1944-45",
+   "view": [
+    14,
+    51,
+    44
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "highlight_color": "#e9c79a",
+   "highlight_at": "Germany",
+   "labels": [
+    {
+     "text": "Normandy",
+     "lon": -0.6,
+     "lat": 49.0,
+     "kind": "city"
+    },
+    {
+     "text": "Berlin",
+     "lon": 13.4,
+     "lat": 52.5,
+     "kind": "city"
+    }
+   ],
+   "arrows": [
+    {
+     "path": [
+      [
+       -0.5,
+       49.3
+      ],
+      [
+       3.5,
+       50.0
+      ],
+      [
+       8.0,
+       51.2
+      ]
+     ],
+     "color": "#2d5ea8",
+     "label": "D-Day, 1944",
+     "at": "Normandy"
+    },
+    {
+     "path": [
+      [
+       30,
+       52.5
+      ],
+      [
+       23,
+       52.5
+      ],
+      [
+       14.5,
+       52.5
+      ]
+     ],
+     "color": "#a8322d",
+     "label": "Red Army",
+     "at": "Soviets"
+    }
+   ],
+   "say": "Now Germany was squeezed from both sides. The Allies pushed in from the west, and the Soviet armies drove towards Berlin."
+  },
+  {
+   "style": "warfront",
+   "type": "war_planes",
+   "kicker": "Air war",
+   "caption": "Allied bombers over Germany",
+   "date": "1944 to 1945",
+   "say": "Allied bombers struck German cities by day and by night."
+  },
+  {
+   "style": "warfront",
+   "type": "war_ruins",
+   "chapter": "The end, May 1945",
+   "kicker": "Berlin",
+   "caption": "Berlin falls",
+   "date": "2 May 1945",
+   "say": "Berlin fell on the second of May, nineteen forty five."
+  },
+  {
+   "style": "archive",
+   "type": "arc_newspaper",
+   "paper": "THE DAILY RECORD",
+   "date": "Wednesday, May 9, 1945",
+   "price": "ONE PENNY",
+   "headline": "Germany Surrenders",
+   "sub": "Victory in Europe",
+   "photo": "crowd",
+   "say": "Six days later, on the eighth of May, Germany surrendered."
+  },
+  {
+   "type": "map_fly",
+   "from": [
+    12,
+    51,
+    34
+   ],
+   "to": [
+    13,
+    51.5,
+    22
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "label": "Germany",
+   "tag": {
+    "text": "May 1945",
+    "lon": 13.4,
+    "lat": 52.5
+   },
+   "say": "The war in Europe was over, and the map of the continent would never be the same."
+  }
+ ]
+}

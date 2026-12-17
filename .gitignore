@@ -1,0 +1,5 @@
+models/
+data/
+films/*/build/
+films/*/*.mp4
+__pycache__/
